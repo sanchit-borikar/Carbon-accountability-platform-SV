@@ -17,7 +17,7 @@ from cities import CITIES_ALL
 
 DB = dict(host=os.getenv("DB_HOST","localhost"), port=os.getenv("DB_PORT","5432"),
           dbname=os.getenv("DB_NAME","vayu_drishti"), user=os.getenv("DB_USER","postgres"),
-          password=os.getenv("DB_PASSWORD","vayu2026"))
+          password=os.environ["DB_PASSWORD"])
 
 # Build CPCB stations from master city list (one station per city)
 _ZONE_MAP = {

@@ -17,7 +17,7 @@ from cities import CITIES_ALL, get_sector
 
 DB = dict(host=os.getenv("DB_HOST","localhost"), port=os.getenv("DB_PORT","5432"),
           dbname=os.getenv("DB_NAME","vayu_drishti"), user=os.getenv("DB_USER","postgres"),
-          password=os.getenv("DB_PASSWORD","vayu2026"))
+          password=os.environ["DB_PASSWORD"])
 
 CITIES = [
     {**c, "sector": get_sector(c["name"])} for c in CITIES_ALL
